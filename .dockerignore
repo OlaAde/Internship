@@ -1,0 +1,11 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+backend/.env
+backend/.mplconfig
+backend/data/raw
+backend/data/processed/features.csv
+Stock price predictionui/node_modules
+Stock price predictionui/dist

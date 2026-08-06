@@ -88,6 +88,11 @@ npm run dev
 
 Open http://127.0.0.1:5173 — Vite proxies `/api/*` to the backend.
 
+## Deploy (Railway / Render)
+
+See **[DEPLOY.md](DEPLOY.md)** for one-click Docker deploy on Render or Railway.
+The image serves the API and the built UI together.
+
 ## API
 
 | Endpoint | Purpose |

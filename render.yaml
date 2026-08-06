@@ -1,0 +1,20 @@
+# Exported for Render blueprint deploys.
+# Dashboard: New → Blueprint → connect this repo.
+
+services:
+  - type: web
+    name: signalforge
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALPHA_VANTAGE_KEY
+        sync: false
+      - key: NEWS_API_KEY
+        sync: false
+      - key: KMP_DUPLICATE_LIB_OK
+        value: "TRUE"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: STATIC_DIR
+        value: /app/frontend_dist

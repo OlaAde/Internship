@@ -6,8 +6,13 @@ import type {
 } from '../types'
 import { getStockBySymbol } from './watchlist'
 
-const API_BASE =
-  import.meta.env.VITE_API_BASE_URL?.replace(/\/$/, '') || '/api'
+const API_BASE = (() => {
+  const raw = import.meta.env.VITE_API_BASE_URL
+  // Dev default: Vite proxy (/api → backend).
+  // Prod Docker: build with VITE_API_BASE_URL= (empty) for same-origin calls.
+  if (raw === undefined) return '/api'
+  return String(raw).replace(/\/$/, '')
+})()
 
 interface BackendBar {
   Date: string
