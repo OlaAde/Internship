@@ -1,3 +1,13 @@
 fastapi
 uvicorn
 requests
+yfinance
+pandas
+python-dotenv
+vaderSentiment
+transformers
+torch
+xgboost
+scikit-learn
+joblib
+numpy

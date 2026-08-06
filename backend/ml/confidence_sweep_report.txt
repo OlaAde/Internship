@@ -1,0 +1,44 @@
+SignalForge confidence sweep — selective Up/Down calls
+Metric: accuracy only on days where |P(up)-0.5| >= band
+Flat/abstain when |P(up)-0.5| < band
+Walk-forward always-call accuracy: 0.5265
+Target accuracy: 70%
+Min coverage: 5%
+
+  band   coverage   acc_calls  n_called    flat%   mean_edge
+--------------------------------------------------------------
+  0.00    100.0%      0.5265     28980    0.0%      0.0498
+  0.02     77.6%      0.5311     22496   22.4%      0.0612
+  0.05     41.3%      0.5268     11974   58.7%      0.0842
+  0.08     17.6%      0.5352      5090   82.4%      0.1132
+  0.10      9.5%      0.5485      2744   90.5%      0.1337
+  0.12      5.3%      0.5559      1529   94.7%      0.1533
+  0.15      2.3%      0.5620       653   97.7%      0.1808
+  0.18      1.0%      0.6115       278   99.0%      0.2046
+  0.20      0.5%      0.5758       132   99.5%      0.2227
+  0.22      0.2%      0.5345        58   99.8%      0.2393
+  0.25      0.0%      0.5000        14  100.0%      0.2633
+  0.30      0.0%         n/a         0  100.0%         n/a
+  0.35      0.0%         n/a         0  100.0%         n/a
+  0.40      0.0%         n/a         0  100.0%         n/a
+
+Chosen operating point (BEST EFFORT (below target)):
+  band = 0.12
+  coverage = 5.3% (1,529 / 28,980 days)
+  accuracy on calls = 55.59%
+  flat/abstain rate = 94.7%
+  Note: could not reach target accuracy at the requested min coverage with current model edge.
+
+Yearly always-call fold accuracies:
+  2015: n=2520, acc=0.4964
+  2016: n=2520, acc=0.5425
+  2017: n=2510, acc=0.5339
+  2018: n=2510, acc=0.5367
+  2019: n=2520, acc=0.5488
+  2020: n=2530, acc=0.5360
+  2021: n=2520, acc=0.5198
+  2022: n=2510, acc=0.4781
+  2023: n=2500, acc=0.5264
+  2024: n=2520, acc=0.5369
+  2025: n=2500, acc=0.5456
+  2026: n=1320, acc=0.5083

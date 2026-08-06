@@ -1,0 +1,35 @@
+SignalForge — accuracy boost results
+Baseline before boost (multi-ticker, always-call): 52.65%
+
+SignalForge accuracy boost comparison
+Market features in matrix: True
+Magnitude threshold tested: 1.00%
+
+config                       n      acc      auc  sel_acc  sel_cov
+----------------------------------------------------------------------
+abs_all_moves            28990   0.5158   0.4998   0.6256     2.2%
+abs_mag_filter           18386   0.5293   0.4981   0.6436     4.7%
+vs_spy_all_moves         28990   0.5086   0.5111   0.5395     5.3%
+vs_spy_mag_filter        18386   0.5276   0.5055   0.5674     3.7%
+
+BEST always-call config: abs_mag_filter acc=0.5293 auc=0.4981
+Its best selective point: band=0.20 acc=64.36% coverage=4.7% meets_70%=False
+Best selective anywhere: abs_mag_filter band=0.20 acc=64.36% coverage=4.7% n=867
+
+
+
+Extended boost experiments
+
+setup        mode      move model         acc      auc    sel18    cov18
+mag          abs         0% shallow    0.5147   0.4993   0.6224     3.0%
+mag          vs_spy      0% shallow    0.5038   0.5099   0.6509     0.6%
+mag          abs         1% shallow    0.5297   0.4973   0.6258     6.5%
+mag          vs_spy      1% shallow    0.5291   0.5055   0.5806     1.3%
+mag          abs         2% shallow    0.5189   0.5018   0.5658    10.7%
+mag          vs_spy      2% shallow    0.5267   0.5024   0.5815     6.0%
+mag          abs         3% shallow    0.5108   0.5062   0.5630    14.2%
+mag          vs_spy      3% shallow    0.5162   0.5024   0.5869    11.5%
+mag          abs         1% deep       0.5189   0.4982   0.5689    14.6%
+mag          abs         2% deep       0.5074   0.4990   0.5572    22.1%
+no_market    abs         0% shallow    0.5264   0.5008   0.6115     1.0%
+per_ticker   abs         1% shallow    0.4997   0.4992   0.4957    30.2%

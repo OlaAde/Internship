@@ -1,0 +1,32 @@
+# Secrets & local env
+backend/.env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+backend/.mplconfig/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Frontend
+Stock price predictionui/node_modules/
+Stock price predictionui/dist/
+
+# Large offline datasets (keep locally; do not commit)
+backend/data/raw/apple_news_data.csv
+backend/data/raw/recent_alpha_news_daily.csv
+backend/data/raw/recent_newsapi_daily.csv
+backend/data/raw/headline_cache/
+backend/data/raw/recent_news_headlines.json
+backend/data/raw/tech_stocks_news_watchlist.csv
+backend/data/raw/fnspid_watchlist_headlines.csv
+backend/data/raw/stock_news_sentiment_watchlist.csv
+backend/data/raw/multi_ticker_daily_sentiment.csv
+backend/data/raw/finbert_title_cache.csv
+backend/data/processed/features.csv

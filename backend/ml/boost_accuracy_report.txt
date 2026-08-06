@@ -1,0 +1,14 @@
+SignalForge accuracy boost comparison
+Market features in matrix: True
+Magnitude threshold tested: 1.00%
+
+config                       n      acc      auc  sel_acc  sel_cov
+----------------------------------------------------------------------
+abs_all_moves            28990   0.5158   0.4998   0.6256     2.2%
+abs_mag_filter           18386   0.5293   0.4981   0.6436     4.7%
+vs_spy_all_moves         28990   0.5086   0.5111   0.5395     5.3%
+vs_spy_mag_filter        18386   0.5276   0.5055   0.5674     3.7%
+
+BEST always-call config: abs_mag_filter acc=0.5293 auc=0.4981
+Its best selective point: band=0.20 acc=64.36% coverage=4.7% meets_70%=False
+Best selective anywhere: abs_mag_filter band=0.20 acc=64.36% coverage=4.7% n=867
