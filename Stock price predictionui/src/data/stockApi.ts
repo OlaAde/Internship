@@ -1,5 +1,6 @@
 import type {
   PricePoint,
+  PredictionHistoryResponse,
   PredictionResult,
   SentimentSummary,
   StockQuote,
@@ -96,4 +97,8 @@ export async function fetchPrediction(symbol: string): Promise<PredictionResult>
 
 export async function fetchSentiment(symbol: string): Promise<SentimentSummary> {
   return apiGet<SentimentSummary>(`/news/${encodeURIComponent(symbol)}`)
+}
+
+export async function fetchPredictionHistory(): Promise<PredictionHistoryResponse> {
+  return apiGet<PredictionHistoryResponse>('/history')
 }

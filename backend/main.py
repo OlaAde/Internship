@@ -15,6 +15,7 @@ from fastapi.staticfiles import StaticFiles
 from routers import stock
 from routers import news
 from routers import predict
+from routers import history
 
 app = FastAPI(
     title="SignalForge API",
@@ -48,6 +49,7 @@ app.add_middleware(
 app.include_router(stock.router)
 app.include_router(news.router)
 app.include_router(predict.router)
+app.include_router(history.router)
 
 
 @app.get("/health")
@@ -70,7 +72,16 @@ if _static_path and _static_path.is_dir():
     def spa_fallback(full_path: str):
         # Do not swallow API / docs / health routes.
         if full_path.startswith(
-            ("stock/", "news/", "predict/", "health", "docs", "openapi", "redoc")
+            (
+                "stock/",
+                "news/",
+                "predict/",
+                "history",
+                "health",
+                "docs",
+                "openapi",
+                "redoc",
+            )
         ):
             from fastapi import HTTPException
 

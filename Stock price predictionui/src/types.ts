@@ -71,3 +71,27 @@ export interface SentimentSummary {
   error?: string
   warning?: string
 }
+
+export interface PredictionHistoryRow {
+  timestamp: string
+  ticker: string
+  prediction: 'UP' | 'DOWN' | 'FLAT' | string
+  probability: number
+  actual_outcome: 'UP' | 'DOWN' | 'FLAT' | string
+  correct: boolean
+  market_regime: string
+  sentiment: string
+}
+
+export interface PredictionHistoryResponse {
+  title: string
+  horizon: string
+  note: string
+  insight: string
+  performance: {
+    overall: number
+    by_ticker: Record<string, number>
+    by_regime: Record<string, number>
+  }
+  predictions: PredictionHistoryRow[]
+}

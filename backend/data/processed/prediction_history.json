@@ -1,0 +1,501 @@
+{
+  "title": "SignalForge Performance",
+  "horizon": "48h",
+  "note": "Walk-forward out-of-time accuracy on resolved Up/Down calls. Flat is an abstain state.",
+  "insight": "When does SignalForge actually work? That is a much more interesting ML question than: Can we get accuracy above 70%?",
+  "performance": {
+    "overall": 0.531,
+    "by_ticker": {
+      "AAPL": 0.552,
+      "NVDA": 0.528,
+      "TSLA": 0.497
+    },
+    "by_regime": {
+      "Bull market": 0.554,
+      "Bear market": 0.511,
+      "High volatility": 0.489
+    }
+  },
+  "predictions": [
+    {
+      "timestamp": "2026-01-07 15:30",
+      "ticker": "V",
+      "prediction": "UP",
+      "probability": 0.6628,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2026-01-06 15:30",
+      "ticker": "NVDA",
+      "prediction": "UP",
+      "probability": 0.7173,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2026-01-05 15:30",
+      "ticker": "V",
+      "prediction": "FLAT",
+      "probability": 0.5303,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2026-01-02 15:30",
+      "ticker": "MSFT",
+      "prediction": "DOWN",
+      "probability": 0.297,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2026-01-01 15:30",
+      "ticker": "GOOGL",
+      "prediction": "UP",
+      "probability": 0.6038,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-31 15:30",
+      "ticker": "XOM",
+      "prediction": "UP",
+      "probability": 0.6639,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-30 15:30",
+      "ticker": "MSFT",
+      "prediction": "DOWN",
+      "probability": 0.2868,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "High volatility",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-29 15:30",
+      "ticker": "V",
+      "prediction": "DOWN",
+      "probability": 0.3948,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-26 15:30",
+      "ticker": "META",
+      "prediction": "DOWN",
+      "probability": 0.425,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-25 15:30",
+      "ticker": "JPM",
+      "prediction": "FLAT",
+      "probability": 0.5063,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-24 15:30",
+      "ticker": "JPM",
+      "prediction": "DOWN",
+      "probability": 0.4132,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-23 15:30",
+      "ticker": "AMZN",
+      "prediction": "UP",
+      "probability": 0.5504,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "High volatility",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-22 15:30",
+      "ticker": "AAPL",
+      "prediction": "FLAT",
+      "probability": 0.4733,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "High volatility",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-19 15:30",
+      "ticker": "JPM",
+      "prediction": "UP",
+      "probability": 0.6609,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "High volatility",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-18 15:30",
+      "ticker": "V",
+      "prediction": "UP",
+      "probability": 0.5925,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-17 15:30",
+      "ticker": "MSFT",
+      "prediction": "FLAT",
+      "probability": 0.4687,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-16 15:30",
+      "ticker": "TSLA",
+      "prediction": "FLAT",
+      "probability": 0.4643,
+      "actual_outcome": "FLAT",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-15 15:30",
+      "ticker": "XOM",
+      "prediction": "DOWN",
+      "probability": 0.3492,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-12 15:30",
+      "ticker": "META",
+      "prediction": "DOWN",
+      "probability": 0.3164,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-11 15:30",
+      "ticker": "AMZN",
+      "prediction": "UP",
+      "probability": 0.5615,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-10 15:30",
+      "ticker": "JPM",
+      "prediction": "UP",
+      "probability": 0.65,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-09 15:30",
+      "ticker": "AMZN",
+      "prediction": "DOWN",
+      "probability": 0.3435,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-08 15:30",
+      "ticker": "NVDA",
+      "prediction": "DOWN",
+      "probability": 0.316,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-05 15:30",
+      "ticker": "MSFT",
+      "prediction": "UP",
+      "probability": 0.6622,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "High volatility",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-04 15:30",
+      "ticker": "GOOGL",
+      "prediction": "DOWN",
+      "probability": 0.2934,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-12-03 15:30",
+      "ticker": "AAPL",
+      "prediction": "UP",
+      "probability": 0.6117,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-12-02 15:30",
+      "ticker": "AMZN",
+      "prediction": "DOWN",
+      "probability": 0.4124,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-12-01 15:30",
+      "ticker": "NVDA",
+      "prediction": "DOWN",
+      "probability": 0.4231,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-28 15:30",
+      "ticker": "TSLA",
+      "prediction": "DOWN",
+      "probability": 0.4023,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-27 15:30",
+      "ticker": "MSFT",
+      "prediction": "UP",
+      "probability": 0.659,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-26 15:30",
+      "ticker": "XOM",
+      "prediction": "FLAT",
+      "probability": 0.5289,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "High volatility",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-25 15:30",
+      "ticker": "MSFT",
+      "prediction": "DOWN",
+      "probability": 0.3814,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-24 15:30",
+      "ticker": "META",
+      "prediction": "DOWN",
+      "probability": 0.2955,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-11-21 15:30",
+      "ticker": "AMZN",
+      "prediction": "DOWN",
+      "probability": 0.3528,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-20 15:30",
+      "ticker": "AMZN",
+      "prediction": "FLAT",
+      "probability": 0.4967,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-19 15:30",
+      "ticker": "META",
+      "prediction": "FLAT",
+      "probability": 0.5054,
+      "actual_outcome": "FLAT",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-18 15:30",
+      "ticker": "V",
+      "prediction": "DOWN",
+      "probability": 0.2895,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-17 15:30",
+      "ticker": "NVDA",
+      "prediction": "DOWN",
+      "probability": 0.3259,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-14 15:30",
+      "ticker": "META",
+      "prediction": "FLAT",
+      "probability": 0.5118,
+      "actual_outcome": "FLAT",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-13 15:30",
+      "ticker": "AMZN",
+      "prediction": "DOWN",
+      "probability": 0.4218,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "High volatility",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-12 15:30",
+      "ticker": "AMZN",
+      "prediction": "UP",
+      "probability": 0.5992,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-11 15:30",
+      "ticker": "TSLA",
+      "prediction": "DOWN",
+      "probability": 0.4305,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-10 15:30",
+      "ticker": "META",
+      "prediction": "DOWN",
+      "probability": 0.3712,
+      "actual_outcome": "UP",
+      "correct": false,
+      "market_regime": "Bear market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-11-07 15:30",
+      "ticker": "NVDA",
+      "prediction": "UP",
+      "probability": 0.6146,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-11-06 15:30",
+      "ticker": "GOOGL",
+      "prediction": "FLAT",
+      "probability": 0.5159,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "High volatility",
+      "sentiment": "Bullish"
+    },
+    {
+      "timestamp": "2025-11-05 15:30",
+      "ticker": "AAPL",
+      "prediction": "DOWN",
+      "probability": 0.3513,
+      "actual_outcome": "DOWN",
+      "correct": true,
+      "market_regime": "Bear market",
+      "sentiment": "Neutral"
+    },
+    {
+      "timestamp": "2025-11-04 15:30",
+      "ticker": "V",
+      "prediction": "UP",
+      "probability": 0.5872,
+      "actual_outcome": "UP",
+      "correct": true,
+      "market_regime": "Bull market",
+      "sentiment": "Bearish"
+    },
+    {
+      "timestamp": "2025-11-03 15:30",
+      "ticker": "MSFT",
+      "prediction": "UP",
+      "probability": 0.6752,
+      "actual_outcome": "DOWN",
+      "correct": false,
+      "market_regime": "Bull market",
+      "sentiment": "Bullish"
+    }
+  ]
+}
